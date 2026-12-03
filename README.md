@@ -2,6 +2,10 @@
 
 # Laravel Rust Google Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-google-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-google-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-google-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-google-ads?style=flat-square)](LICENSE.md)
+
 Google Ads REST client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - GAQL search (streamed) and account info;
