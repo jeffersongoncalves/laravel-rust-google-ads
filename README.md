@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-google-ads](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-google-ads = { git = "https://github.com/jeffersongoncalves/laravel-rust-google-ads" }
+laravel-rust-google-ads = "0.2"
 ```
 
 ```rust
