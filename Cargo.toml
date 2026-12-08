@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-google-ads"
+name = "jeffersongoncalves-laravel-rust-google-ads"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Google Ads REST client for Laravel for Rust: GAQL search, perform
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-google-ads"
 keywords = ["laravel", "google-ads", "advertising", "api-client"]
+
+[lib]
+name = "laravel_rust_google_ads"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
